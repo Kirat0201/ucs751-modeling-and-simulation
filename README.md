@@ -4,7 +4,7 @@ Name: Harkirat Singh
 
 Roll number: 102317074
 
-Solutions to UCS751 Assignment 1 and Assignment 2. Each assignment is in its own folder.
+Solutions to UCS751 Assignment 1 and Assignment 2.
 
 | Assignment | Folder | Solutions |
 |---|---|---|
